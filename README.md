@@ -1,14 +1,12 @@
 # 👋 Hi, I'm Aiman Fathima
 
-### 🎓 Electronics & Instrumentation Engineering Student
-
 I'm passionate about **Embedded Systems** and enjoy building projects that combine hardware and software. I'm continuously improving my programming skills and creating practical solutions using embedded technologies.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 Electronics & Instrumentation Engineering (EIE) Student
+* 🎓 Engineering Student
 * 💻 Passionate about Embedded Systems and Electronics
 * 🌱 Currently learning Embedded C, Python, and Arduino
 * 🔧 Interested in Microcontrollers, IoT, and Automation
